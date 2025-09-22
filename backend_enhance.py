@@ -74,17 +74,17 @@ RATES: Dict[int, Dict[str, float]] = {
     24: {"succ":  1.0, "des": 1.0, "down": 6.5, "pity": 3.5},
     25: {"succ":  0.5, "des": 1.0, "down": 6.5, "pity": 3.0},
 
-    26: {"succ":  2.0, "des": 1.1, "down": 8.0,  "pity": 3.0},
-    27: {"succ":  1.8, "des": 1.2, "down": 8.0,  "pity": 3.0},
-    28: {"succ":  1.6, "des": 1.3, "down": 9.0,  "pity": 3.0},
-    29: {"succ":  1.5, "des": 1.4, "down": 9.0,  "pity": 3.0},
-    30: {"succ":  1.3, "des": 1.5, "down": 10.0, "pity": 3.0},
-    31: {"succ":  1.2, "des": 1.6, "down": 10.0, "pity": 3.0},
-    32: {"succ":  1.1, "des": 1.7, "down": 12.0, "pity": 3.0},
-    33: {"succ":  1.0, "des": 1.8, "down": 12.0, "pity": 3.0},
-    34: {"succ":  0.9, "des": 1.9, "down": 14.0, "pity": 3.0},
-    35: {"succ":  0.8, "des": 2.0, "down": 14.0, "pity": 3.0},
-    36: {"succ":  0.5, "des": 2.0, "down": 15.0, "pity": 3.0},
+    26: {"succ":  2.0, "des": 1.2, "down": 8.0,  "pity": 3.0},
+    27: {"succ":  1.8, "des": 1.4, "down": 8.0,  "pity": 3.0},
+    28: {"succ":  1.6, "des": 1.6, "down": 9.0,  "pity": 3.0},
+    29: {"succ":  1.5, "des": 1.8, "down": 9.0,  "pity": 3.0},
+    30: {"succ":  1.3, "des": 2.0, "down": 10.0, "pity": 3.0},
+    31: {"succ":  1.2, "des": 2.5, "down": 10.0, "pity": 3.0},
+    32: {"succ":  1.1, "des": 3.0, "down": 12.0, "pity": 3.0},
+    33: {"succ":  1.0, "des": 3.5, "down": 12.0, "pity": 3.0},
+    34: {"succ":  0.9, "des": 4.0, "down": 14.0, "pity": 3.0},
+    35: {"succ":  0.8, "des": 5.0, "down": 14.0, "pity": 3.0},
+    36: {"succ":  0.5, "des": 5.0, "down": 15.0, "pity": 3.0},
 }
 
 ESTHER_EX_LABELS: Dict[int, str] = {
